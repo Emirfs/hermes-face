@@ -1,0 +1,18 @@
+# Sırlar / kişisel veri olabilecekler
+backup/
+*.bin
+face_state.json
+face_config.json
+spotify_status.json
+spotify_cmd.json
+*.log
+# Derleme / indirilenler
+.pio/
+doom/
+__pycache__/
+*.pyc
+# Üretilen önizleme/ses
+*.wav
+doom_snap*.png
+doom_variants*.png
+prev_*.png
