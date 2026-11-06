@@ -13,8 +13,8 @@ import time
 
 HOST, PORT = "127.0.0.1", 47811
 HERE = os.path.dirname(os.path.abspath(__file__))
-PY = "C:/Python314/python.exe"
-PYW = "C:/Python314/pythonw.exe"
+PY = sys.executable
+PYW = os.path.join(os.path.dirname(sys.executable), "pythonw.exe")
 
 
 def send(msg, tries=1):

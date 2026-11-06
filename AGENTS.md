@@ -32,6 +32,7 @@ host/doom_stream.py: Chocolate Doom'u görünmez pencerede çalıştırıp OLED'
 - Dokunma çalgısı prototipi: güç/vuruş hızı/titreme -> nota, şiddet, parlaklık, vibrato (--sim ile test edildi, gerçek elle çalınmadı*)
 
 ## Evde kurulum
+Kısa yol: README'deki hızlı kurulum (`flash.py`, `install_hooks.py`, `setup_doom.py`). Aşağısı elle/ayrıntı.
 1. Gerekenler: Python 3.12+, `pip install pillow numpy sounddevice pyserial platformio esptool`. Hermes Agent kurulu olmalı (Spotify bağlantısı ve hook'lar için).
 2. `platformio.ini`: ESP32-S3, flash 4MB, `board_upload.flash_size = 4MB`, `default.csv`. 8MB varsayımı boot döngüsü yapar.
 3. Firmware yükleme: PlatformIO'nun eski esptool'u bu kartın USB'sine bağlanamadı. Şunu kullan:

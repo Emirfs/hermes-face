@@ -14,3 +14,16 @@ Yapay zekâ ya da yeni oturum için asıl belge: **[AGENTS.md](AGENTS.md)** (mim
  "gaze": true, "away_after": 480, "sleep_after": 2700,
  "touch_actions": {"2": "next", "3": "toggle", "4": "tickle"}}
 ```
+
+## Hızlı kurulum (Windows)
+```
+git clone https://github.com/Emirfs/hermes-face && cd hermes-face
+pip install -r requirements.txt
+python flash.py            # hazır firmware (firmware/v0.6.0), yedek alır
+python install_hooks.py    # Hermes hook'larını kaydeder (hermes kurulu olmalı)
+copy face_config.example.json face_config.json
+python setup_doom.py       # isteğe bağlı: Doom
+```
+Servis ilk Hermes olayında kendiliğinden başlar. Elle: `python host/face_daemon.py`. Sonra: `python host/face.py demo`.
+Dokunma çalgısı: `python host/touch_synth.py` (ayrıntı INSTRUMENT_PLAN.md). Kaynaktan derleme: `platformio run` (AGENTS.md).
+Hermes skill kopyası: `skill/SKILL.md`.

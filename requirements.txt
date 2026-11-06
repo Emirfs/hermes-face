@@ -1,0 +1,6 @@
+pillow
+numpy
+sounddevice
+pyserial
+platformio
+esptool

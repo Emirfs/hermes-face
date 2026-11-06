@@ -1,6 +1,7 @@
 # Sırlar / kişisel veri olabilecekler
 backup/
 *.bin
+!firmware/**/*.bin
 face_state.json
 face_config.json
 spotify_status.json
