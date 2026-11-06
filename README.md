@@ -4,6 +4,8 @@ ESP32-S3 + SSD1306 OLED "masaüstü companion" yüzü: Hermes Agent sohbetlerine
 
 Yapay zekâ ya da yeni oturum için asıl belge: **[AGENTS.md](AGENTS.md)** (mimari, kurulum, tuzaklar, plan, malzeme listesi).
 
+Çalgı planı: **[INSTRUMENT_PLAN.md](INSTRUMENT_PLAN.md)**
+
 Önizleme: `python host/face_render.py sheet preview_sheet.png`
 
 Örnek `face_config.json` (repoda yok, kendin oluştur):

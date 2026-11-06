@@ -54,6 +54,7 @@ host/doom_stream.py: Chocolate Doom'u görünmez pencerede çalıştırıp OLED'
 Flash yedekleri (`backup/*.bin`, içinde Wi-Fi/anahtar olabilir), `face_state.json`, `spotify_*.json`, loglar, Doom dosyaları, kimlik bilgisi. `.gitignore` bunları dışlar. Token/şifre yazma.
 
 ## Sıradaki işler (Emir'le konuşulan plan)
+Çalgının tam planı (devre, pin, malzeme, test): **INSTRUMENT_PLAN.md**. Aşağıdakiler onun özeti.
 1. **Dokunma çalgısını gerçek telle ayarla:** eşikler (touch_synth.py Features: 0.06 temas, 0.035 bırakış), `face_daemon.py` Gestures süreleri (0.35 sn okşama, 0.5 sn çoklu dokunuş). Çalarken yüz şarkı söylesin (yeni `sing` mimiği + ağız/ritim).
 2. **Ten/heyecan sensörü (GSR):** iki elektrot (bakır bant/çelik) + 100k-1M seri direnç -> ADC1 pini (GPIO1-10; Wi-Fi açıkken ADC2 kullanma). Deri iletkenliği taban -> ses rengi, hızlı değişim -> vibrato. KİMLİK TANIMA YOK (Emir istemedi); ses dokunuşun duygusuna/heyecanına göre. Akım 3.3V + seri direnç, şebekeye bağlama.
 3. **Çok tuşlu çalgı:** ESP32-S3-DevKitC-1 (GPIO1-14 dokunma). 8 tel pentatonik/klavye, tel uzunluğu <30 cm, ses kablosunu dokunma teline yaklaştırma, çalgı modunda Wi-Fi kapalı.
