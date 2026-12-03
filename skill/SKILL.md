@@ -5,9 +5,9 @@ description: Use when driving the Hermes OLED face (mood, say).
 
 # Hermes masaüstü companion yüzü (ESP32-S3 Super Mini + SSD1306)
 
-Proje: bu reponun kökü. Donanım: SSD1306 128x64, SDA=GPIO8, SCL=GPIO9, 0x3C.
-ESP: ESP32-S3 (USB VID 303A, port otomatik bulunur).
-Python her zaman `C:/Python314/python.exe` (pyserial, platformio, esptool orada).
+Proje: bu reponun kökü (`hermes-face/`, nereye klonlandıysa; yollar repo köküne göre). Donanım: SSD1306 128x64, SDA=GPIO8, SCL=GPIO9, 0x3C.
+ESP: ESP32-S3 (USB VID 303A, port otomatik bulunur; gerekirse `COMx` elle verilir).
+Python: pyserial, platformio ve esptool kurulu olan Python (`pip install -r requirements.txt`).
 
 ## Mimari (otomatik tepki)
 - `host/face_daemon.py`: ESP portunu tek başına tutar, 127.0.0.1:47811 üzerinden komut alır, kopunca yeniden bağlanır. Hook ilk çalıştığında kendiliğinden başlatır.
